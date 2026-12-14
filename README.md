@@ -25,7 +25,7 @@ Mynet Finans'tan USD/TRY kurunu izleyen ve değişiklik olduğunda Telegram üze
 
 1. **Repo'yu klonlayın:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/WebChangeNotifier.git
+   git clone https://github.com/Berkanberker/WebChangeNotifier.git
    cd WebChangeNotifier
    ```
 
